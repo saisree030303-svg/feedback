@@ -1,0 +1,12 @@
+django>=5.0
+pdf2image>=1.17.0
+opencv-python-headless>=4.8.0
+numpy<2.0
+imutils
+pillow
+PyPDF2
+pymupdf
+gunicorn
+uvicorn
+psycopg2-binary>=2.9.9
+dj-database-url>=2.1.0
